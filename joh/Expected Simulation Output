@@ -1,0 +1,21 @@
+f you are using Icarus Verilog + GTKWave, compile the design:
+
+iverilog -o johnson_counter_sim johnson_counter.v johnson_counter_tb.v
+
+Run the simulation:
+
+vvp johnson_counter_sim
+
+Open the waveform:
+
+gtkwave johnson_counter.vcd
+
+Take a screenshot of the waveform and save it as:
+
+simulation/waveform.png
+
+The waveform should contain:
+
+clk
+reset
+q[3:0]
